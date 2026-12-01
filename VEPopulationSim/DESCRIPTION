@@ -17,7 +17,7 @@ Imports:
     data.table,
     fields
 Encoding: UTF-8
-RoxygenNote: 7.3.3
 Collate: 
     'ReadPopulationSimOutput.R'
     'LocateEmployment.R'
+Config/roxygen2/version: 8.1.1

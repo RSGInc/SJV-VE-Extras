@@ -1,9 +1,9 @@
-Package: VELCOGRSPM
+Package: VESJRSPM
 Type: Package
 Title: San Joaquin VE Regional Models
 Version: 1.0
 Date: 2025-10-01
-Authors@R: c(person("Nick", "Fischer", role=c("ctb"), email="nicholas.fischer@rsginc.com"), person("Jonathan", "Slason", role=c("aut", "cre"), email="jonathan.slason@rsginc.com"))
+Authors@R: c(person("Nick", "Fisher", role=c("ctb"), email="nicholas.fisher@rsginc.com"), person("Jonathan", "Slason", role=c("aut", "cre"), email="jonathan.slason@rsginc.com"))
 Maintainer: RSG  <jonathan.slason@rsginc.com>
 Copyright: 2025, RSG Inc.
 URL: http://www.rsginc.com
@@ -14,5 +14,5 @@ Encoding: UTF-8
 Depends: R (>= 3.6.0)
 VignetteBuilder: knitr
 Roxygen: list(load="source")
-RoxygenNote: 7.3.1
 Remotes:
+Config/roxygen2/version: 8.1.1

@@ -1,8 +1,8 @@
 @ECHO OFF
 SETLOCAL EnableExtensions
-SET /P CHOOSE_R=Do you want to choose R or set VE library?(y/n):
-IF /I "%CHOOSE_R%"=="y"	GOTO CHOSEN_R 
-IF /I "%CHOOSE_R%"=="n"	GOTO CHOSEN_VE_LIB
+SET /P CHOOSE_R=Do you want to choose R or set VE library?(R/ve-lib):
+IF /I "%CHOOSE_R%"=="R"	GOTO CHOSEN_R 
+IF /I "%CHOOSE_R%"=="ve-lib"	GOTO CHOSEN_VE_LIB
 
 :CHOSEN_R
 SET /P WHICH_R=Provide path for the R installation directory:
@@ -95,6 +95,7 @@ IF "%App%" EQU "VEPowertrainsAndFuelsSJV" ECHO Installing %App% && CALL "%WHICH_
 IF "%App%" EQU "VESimLandUseDL" ECHO Installing %App% && CALL "%WHICH_R%\bin\R.exe" CMD INSTALL -l "%VE_LIB%" "%~dp0\%App%"
 IF "%App%" EQU "VETravelDemandWFH" ECHO Installing %App% && CALL "%WHICH_R%\bin\R.exe" CMD INSTALL -l "%VE_LIB%" "%~dp0\%App%"
 IF "%App%" EQU "VETravelPerformanceDL" ECHO Installing %App% && CALL "%WHICH_R%\bin\R.exe" CMD INSTALL -l "%VE_LIB%" "%~dp0\%App%"
+IF "%App%" EQU "VELandUseSJVSimHH" ECHO Installing %App% && CALL "%WHICH_R%\bin\R.exe" CMD INSTALL -l "%VE_LIB%" "%~dp0\%App%"
 IF "%App%" EQU "VESJRSPM" ECHO Installing %App% && CALL "%WHICH_R%\bin\R.exe" CMD INSTALL -l "%VE_LIB%" "%~dp0\%App%"
 IF "%App%" EQU "All Modules" (
 CALL :Process 1 2 3 4 5 6 7 8 9 10 11 12
